@@ -25,6 +25,8 @@ def davomat_foizi(con, talaba_id):
         "SELECT COUNT(*), COALESCE(SUM(keldi),0) FROM davomat WHERE talaba_id=?",
         (talaba_id,),
     ).fetchone()
+    if jami == 0:
+        return 0.0
     return keldi * 100 / jami
 
 
