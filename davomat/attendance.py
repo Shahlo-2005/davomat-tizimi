@@ -7,9 +7,9 @@ def talaba_qosh(con, ism, guruh):
 
 
 def talaba_qidir(con, ism):
-    # ZAIF: foydalanuvchi kiritgan qiymat SQL ichiga to'g'ridan-to'g'ri qo'yilgan
-    sql = f"SELECT id, ism, guruh FROM talabalar WHERE ism LIKE '%{ism}%'"
-    return con.execute(sql).fetchall()
+    # XAVFSIZ: parametrli so'rov, kiritilgan qiymat SQL buyrug'i sifatida talqin qilinmaydi
+    sql = "SELECT id, ism, guruh FROM talabalar WHERE ism LIKE ?"
+    return con.execute(sql, (f"%{ism}%",)).fetchall()
 
 
 def belgila(con, talaba_id, sana, keldi):
