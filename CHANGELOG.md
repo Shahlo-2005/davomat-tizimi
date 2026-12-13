@@ -1,7 +1,7 @@
 # O'zgarishlar tarixi
 
 ## [Unreleased]
-- Hozircha o'zgarish yo'q
+- Qo'shildi: noto'g'ri kirishlarda hisobni vaqtincha bloklash
 
 ## [0.1.0] - 2026-12-13
 - Ro'yxatdan o'tish, kirish, davomat belgilash va foiz hisoblash
