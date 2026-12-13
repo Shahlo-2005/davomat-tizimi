@@ -4,6 +4,7 @@ Talabalarning dars davomatini yuritish, hisoblash va hisobot olish uchun kichik 
 
 ## Imkoniyatlar
 - Foydalanuvchi ro'yxatdan o'tishi va tizimga kirishi
+- Guruh bo'yicha CSV hisobot
 - Talabalar ro'yxati va davomat belgilash
 - Davomat foizi va holatini hisoblash
 
