@@ -1,0 +1,6 @@
+"""Tizim sozlamalari."""
+MIN_PAROL = 8
+MAX_PAROL = 20
+MAX_URINISH = 5
+BLOKLASH_DAQIQA = 15
+PBKDF2_ITER = 100_000
